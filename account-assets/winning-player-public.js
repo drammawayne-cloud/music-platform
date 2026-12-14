@@ -1,4 +1,4 @@
-import {apiOrigin,siteFetch} from './account-assets/site-context.js';
+import {apiOrigin,siteFetch} from './site-context.js';
 const $=s=>document.querySelector(s),params=new URLSearchParams(location.search),artistId=params.get('artist_id'),audio=$('#audio');
 let catalog=null,currentId='';
 function text(node,value){node.textContent=value||'';}
